@@ -5,3 +5,10 @@ theme = light:Rose Pine Dawn Custom,dark:Basic Dark
 font-size = 14
 # Same as "Use Option as Meta key" in Terminal.app
 macos-option-as-alt = true
+
+# Switch tabs with Cmd+Shift+Left/Right, like Terminal.app
+keybind = super+shift+left=previous_tab
+keybind = super+shift+right=next_tab
+
+# Tabs live in the titlebar, which gives the active tab a clearly raised, highlighted look
+macos-titlebar-style = tabs
